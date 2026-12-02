@@ -5,6 +5,7 @@ import { OrangeDash } from '../pages/OrangeDash.page';
 import { ApiUtils } from '../utils/api.utils';
 import { AdminScreen } from '../pages/adminScreen.page';
 import { sauceLogin } from '../pages/sauceLogin.page';
+import { PracticeFormPage } from '../pages/PracticeFormPage';
 
 
 type MyFixtures = {
@@ -13,6 +14,7 @@ type MyFixtures = {
     apiUtilsFixture: ApiUtils;
     adminScreenFixture: AdminScreen;
     sauceLoginFixture: sauceLogin;
+    practiceFormFixture: PracticeFormPage;
 }
 
 
@@ -33,6 +35,9 @@ export const test = base.extend<MyFixtures>({
     },
     sauceLoginFixture: async({page},use) => {
         await use(new sauceLogin(page)); 
+    },
+    practiceFormFixture: async ({ page }, use) => {
+    await use(new PracticeFormPage(page));
     }
 })
 
