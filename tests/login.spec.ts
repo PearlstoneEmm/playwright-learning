@@ -12,7 +12,9 @@ test('loginSauce', async({page}) => {
 
     await page.waitForTimeout(3000);
 
-    await lp.clickLogin()
+    await lp.clickLogin();
+
+    console.log("Sauce Logged in");
 
 
 });

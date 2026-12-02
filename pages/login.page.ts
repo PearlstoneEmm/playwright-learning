@@ -16,6 +16,7 @@ export class loginPage{
 
     async navigate(){
         await this.page.goto('https://www.saucedemo.com/');
+        console.log('User landed successfully');
     }
 
     async enterCreds(userName: string, passWord: string){
