@@ -5,4 +5,3 @@ export const users = {
         password: process.env.ADMIN_PASSWORD!      
     }
 };
-
